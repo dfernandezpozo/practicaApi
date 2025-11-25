@@ -1,0 +1,14 @@
+C:\Users\dfp00\OneDrive\Escritorio\examenAPIpract\bin\Debug\net10.0\examenAPIpract.exe
+C:\Users\dfp00\OneDrive\Escritorio\examenAPIpract\bin\Debug\net10.0\examenAPIpract.deps.json
+C:\Users\dfp00\OneDrive\Escritorio\examenAPIpract\bin\Debug\net10.0\examenAPIpract.runtimeconfig.json
+C:\Users\dfp00\OneDrive\Escritorio\examenAPIpract\bin\Debug\net10.0\examenAPIpract.dll
+C:\Users\dfp00\OneDrive\Escritorio\examenAPIpract\bin\Debug\net10.0\examenAPIpract.pdb
+C:\Users\dfp00\OneDrive\Escritorio\examenAPIpract\obj\Debug\net10.0\examenAPIpract.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dfp00\OneDrive\Escritorio\examenAPIpract\obj\Debug\net10.0\examenAPIpract.AssemblyInfoInputs.cache
+C:\Users\dfp00\OneDrive\Escritorio\examenAPIpract\obj\Debug\net10.0\examenAPIpract.AssemblyInfo.cs
+C:\Users\dfp00\OneDrive\Escritorio\examenAPIpract\obj\Debug\net10.0\examenAPIpract.csproj.CoreCompileInputs.cache
+C:\Users\dfp00\OneDrive\Escritorio\examenAPIpract\obj\Debug\net10.0\examenAPIpract.dll
+C:\Users\dfp00\OneDrive\Escritorio\examenAPIpract\obj\Debug\net10.0\refint\examenAPIpract.dll
+C:\Users\dfp00\OneDrive\Escritorio\examenAPIpract\obj\Debug\net10.0\examenAPIpract.pdb
+C:\Users\dfp00\OneDrive\Escritorio\examenAPIpract\obj\Debug\net10.0\examenAPIpract.genruntimeconfig.cache
+C:\Users\dfp00\OneDrive\Escritorio\examenAPIpract\obj\Debug\net10.0\ref\examenAPIpract.dll
